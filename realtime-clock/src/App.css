@@ -1,26 +1,73 @@
-body {
+/* Reset */
+* {
   margin: 0;
-  transition: background-color 0.5s ease, color 0.5s ease;
-  font-family: Arial, sans-serif;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
-/* Light Theme */
-body.light {
-  background-color: #e4f1ff;
-  color: #0b3c60;
-}
-
-/* Dark Theme */
-body.dark {
-  background-color: #0b3c60;
-  color: #e4f1ff;
-}
-
-.container {
+/* Full screen center */
+body {
   height: 100vh;
+  width: 100vw;
   display: flex;
-  flex-direction: column;
   justify-content: center;
   align-items: center;
-  font-size: 2.2rem;
+  transition: background 0.8s ease, color 0.8s ease;
+}
+
+/* Theme Colors */
+body.light-mode {
+  background: #e6f2ff;
+  color: #003b73;
+}
+
+body.dark-mode {
+  background: #00172b;
+  color: #ffffff;
+}
+
+/* Clock container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  padding: 40px 60px;
+  border-radius: 20px;
+  text-align: center;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.date {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.time {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.mode-text {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .time {
+    font-size: 2.6rem;
+  }
+  .clock-box {
+    padding: 25px;
+    width: 95%;
+  }
 }
